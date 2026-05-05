@@ -1,0 +1,25 @@
+abracadabra-app/
+├── .env.example
+├── .gitignore
+├── README.md
+├── package.json
+├── app.json
+├── App.js
+├── /assets/
+│   └── logo-3cards.png          ← your neon 3-card logo
+├── /screens/
+│   ├── HomeScreen.js
+│   ├── ScanEverything.js
+│   ├── ResultsTabs.js
+│   └── PricingScreen.js
+├── /components/
+│   ├── CategoryTabs.js
+│   ├── ItemCard.js
+│   └── LogoHeader.js
+├── /utils/
+│   ├── ExportUtils.js
+│   ├── StripeCheckout.js
+│   └── CompsAPI.js
+└── /constants/
+    ├── Colors.js
+    └── Categories.js

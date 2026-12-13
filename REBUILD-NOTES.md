@@ -403,3 +403,20 @@ into utils/VoiceReadout.js.)
   docs/ was rebuilt from the updated source). Earlier sections of
   these notes keep the old name where they record what the address
   was at the time — that history is unchanged.
+
+- **White-screen fix (Dec 13, 2026 ~4:42pm ET):** Once Pages went
+  live, https://jupitaltech.github.io/Abracadabra/ served only a
+  white screen. Cause: app.json experiments.baseUrl was
+  "/abracadabra" (lowercase), so the web build loaded its JS bundle
+  from /abracadabra/_expo/... — but GitHub Pages serves this repo
+  under /Abracadabra/ (capital A, matching the repo name), so the
+  bundle 404'd and nothing rendered. (The Phase 3 section above
+  records the baseUrl as "/Abracadabra"; the file on disk actually
+  carried the lowercase form — the record is corrected here, not
+  rewritten.) Fix: baseUrl changed to "/Abracadabra", web export
+  re-run, docs/ restaged (new bundle
+  AppEntry-b184ed4e16b1e0e2180571a33cf90afd.js), and pushed. The
+  staged index.html now references /Abracadabra/_expo/... paths.
+  Note the app's internal base path is now /Abracadabra; the
+  lowercase /abracadabra/ address does not serve this repo's Pages
+  site.

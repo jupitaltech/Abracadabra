@@ -1,7 +1,7 @@
 {
   "expo": {
     "experiments": {
-      "baseUrl": "/abracadabra"
+      "baseUrl": "/Abracadabra"
     },
     "android": {
       "adaptiveIcon": {

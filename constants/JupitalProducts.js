@@ -55,7 +55,7 @@ export const JUPITAL_PRODUCTS = [
       'Jennifer and her friends, right in your browser.',
     price: 'FREE',
     note: 'Free for now — $1 on the Google Play Store at launch.',
-    link: 'https://gammarayzx.github.io/ai-pals/',
+    link: 'https://jupitaltech.github.io/ai-pals/',
     status: 'live',
     actionLabel: 'OPEN SUPER AI PALS →',
   },

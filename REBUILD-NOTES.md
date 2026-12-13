@@ -393,3 +393,13 @@ into utils/VoiceReadout.js.)
   could not be pushed through it and are listed in the publish report.
   The repo was private at publish time; GitHub Pages needs Jon to make
   it public and enable Pages (Settings → Pages → main branch, /docs).
+- **GitHub username rename (Dec 13, 2026 ~4:11pm ET):** Jon renamed
+  his GitHub account gammarayzx → **jupitaltech** (same account;
+  display name "Jupital Technologies") and authorized updating all
+  links/references to the new name. Live-facing URLs in the current
+  source were updated (the Super AI Pals cross-promo link in
+  constants/JupitalProducts.js now points to
+  https://jupitaltech.github.io/ai-pals/, and the web build under
+  docs/ was rebuilt from the updated source). Earlier sections of
+  these notes keep the old name where they record what the address
+  was at the time — that history is unchanged.

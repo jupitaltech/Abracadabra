@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "experiments": {
+      "baseUrl": "/abracadabra"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0B0D2A",
+        "foregroundImage": "./assets/icon.png"
+      },
+      "package": "com.gammarayzx.abracadabra"
+    },
+    "icon": "./assets/icon.png",
+    "ios": {
+      "supportsTablet": true
+    },
+    "name": "Abracadabra",
+    "newArchEnabled": true,
+    "orientation": "portrait",
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow Abracadabra to use your camera to scan collectibles."
+        }
+      ],
+      "expo-mail-composer"
+    ],
+    "slug": "abracadabra-app",
+    "splash": {
+      "backgroundColor": "#0B0D2A",
+      "image": "./assets/logo-3cards.png",
+      "resizeMode": "contain"
+    },
+    "userInterfaceStyle": "dark",
+    "version": "1.0.0",
+    "web": {
+      "favicon": "./assets/icon.png"
+    }
+  }
+}

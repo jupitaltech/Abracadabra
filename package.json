@@ -1,0 +1,41 @@
+{
+  "name": "abracadabra-app",
+  "version": "1.0.0",
+  "main": "node_modules/expo/AppEntry.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "@react-navigation/bottom-tabs": "^6.6.1",
+    "@react-navigation/native": "^6.1.18",
+    "@stripe/stripe-react-native": "0.50.3",
+    "babel-preset-expo": "~54.0.10",
+    "expo": "~54.0.0",
+    "expo-camera": "~17.0.10",
+    "expo-file-system": "~19.0.0",
+    "expo-linear-gradient": "~15.0.8",
+    "expo-mail-composer": "~15.0.8",
+    "expo-sharing": "~14.0.0",
+    "expo-speech": "~14.0.8",
+    "expo-status-bar": "~3.0.9",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "react-native": "0.81.5",
+    "react-native-gesture-handler": "~2.28.0",
+    "react-native-reanimated": "~4.1.1",
+    "react-native-safe-area-context": "~5.6.0",
+    "react-native-screens": "~4.16.0",
+    "react-native-svg": "15.12.1",
+    "react-native-web": "^0.21.0",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.20.0",
+    "react-native-dotenv": "^3.4.11"
+  },
+  "private": true
+}
